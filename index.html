@@ -191,4 +191,55 @@ a{text-decoration:none}
 <b>6. How do I pay?</b><br>EFT / Bank Transfer. I send you banking details on WhatsApp.<br><br>
 <b>7. Is the deposit refundable?</b><br>No. The deposit secures your booking and covers the work to build your first draft.<br><br>
 <b>8. What if I don't like the first draft?</b><br>I fix it. You get 1 round of small changes - text, colours, pictures.<br><br>
-<b>9. Can I change text / pictures after it's
+<b>9. Can I change text / pictures after it's live?</b><br>Small changes in the first 7 days are free. Bigger changes are charged.<br><br>
+<b>10. Will it work on phones?</b><br>Yes. It is built mobile-first. Most of your customers are on phones.<br><br>
+<b>11. Will I show up on Google?</b><br>Your site is built for Google, but Google ranking takes time. For instant Google listing, add Google Business Profile setup.<br><br>
+<b>12. Do you do logo design?</b><br>No. Logo design is charged separately / not included in R999.<br><br>
+<b>13. Can you add an online shop later?</b><br>Yes. Shop page is charged per page / as a separate upgrade.<br><br>
+<b>14. Can I add extra pages later?</b><br>Yes. Extra pages like Shop, Gallery, About are charged per page.<br><br>
+<b>15. Do you do professional email?</b><br>No. Email like info@yourbusiness.co.za is charged separately.<br><br>
+<b>16. Do you set up Google Business Profile?</b><br>No. Google Business Profile setup is charged separately.<br><br>
+<b>17. What if I don't have pictures or a logo?</b><br>I use clean stock pictures that fit your business. You can send your own later.<br><br>
+<b>18. Do you write the words on my website?</b><br>Yes. I write simple, clear words from the info you send me on WhatsApp.<br><br>
+<b>19. Who owns the website?</b><br>You do. 100%. Once final payment is done, it is yours.<br><br>
+<b>20. How do I start?</b><br>WhatsApp me on 069 467 3884, pay R500 deposit, send your business info. I start building.
+</div>
+<button onclick="document.getElementById('faq').style.display='none'" style="width:100%;margin-top:18px;padding:14px;background:#0b6fc2;color:#fff;border:none;border-radius:10px;font-weight:800;font-size:16px;cursor:pointer">Close</button>
+</div>
+</div>
+
+<div id="tcs" style="display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.7);z-index:999;padding:20px" onclick="if(event.target==this)this.style.display='none'">
+<div style="background:#fff;max-width:500px;margin:60px auto;padding:24px;border-radius:16px;max-height:80vh;overflow-y:auto">
+<h2 style="font-size:22px;margin-bottom:14px">T's & C's - R999 Website</h2>
+<p style="font-weight:800;margin-bottom:10px">What is NOT included in the R999:</p>
+<p style="line-height:1.8;font-size:16px">
+❌ Domain name (e.g. http://www.yourbusiness.co.za) - You pay this yearly, around R120 - R150 per year<br>
+❌ Domain setup / connecting your domain - Charged separately<br>
+❌ Professional email setup (e.g. info@yourbusiness.co.za) - Charged separately<br>
+❌ Extra pages (e.g. Shop page, Gallery page, About page) - Charged per page<br>
+❌ Logo design<br>
+❌ Google Business Profile setup
+</p>
+<button onclick="document.getElementById('tcs').style.display='none'" style="width:100%;margin-top:18px;padding:14px;background:#0b6fc2;color:#fff;border:none;border-radius:10px;font-weight:800;font-size:16px;cursor:pointer">Close</button>
+</div>
+</div>
+
+<div style="background:#0b6fc2;color:#fff;text-align:center;padding:24px 16px;font-size:14px;line-height:1.7">
+<b>Kumeshen Builds Websites - Durban</b><br>
+WhatsApp: 069 467 3884 • R999 Once-Off • No Monthly Fees<br>
+© 2026 Kumeshen Builds Websites. All rights reserved.
+</div>
+
+<div id="waFloat" style="position:fixed;bottom:18px;right:18px;background:#25D366;color:#fff;padding:14px 18px;border-radius:50px;font-weight:900;box-shadow:0 5px 15px rgba(0,0,0,.3);z-index:99;cursor:grab;touch-action:none;user-select:none">💬 WhatsApp Me</div>
+<script>
+function sendToWhatsApp(e){e.preventDefault();var n=document.getElementById('name').value;var b=document.getElementById('biz').value;var m=document.getElementById('msg').value;var text="Hi Kumeshen! I'm "+n+" from "+b+". "+m;window.open("https://wa.me/27694673884?text="+encodeURIComponent(text),"_blank");}
+var wa=document.getElementById('waFloat');
+var dragging=false,startX,startY,origX,origY;
+function startDrag(e){dragging=true;var p=e.touches?e.touches[0]:e;startX=p.clientX;startY=p.clientY;var r=wa.getBoundingClientRect();origX=r.left;origY=r.top;wa.style.cursor='grabbing';}
+function moveDrag(e){if(!dragging)return;var p=e.touches?e.touches[0]:e;var dx=p.clientX-startX;var dy=p.clientY-startY;wa.style.left=(origX+dx)+'px';wa.style.top=(origY+dy)+'px';wa.style.right='auto';wa.style.bottom='auto';}
+function endDrag(e){if(!dragging)return;dragging=false;wa.style.cursor='grab';var moved=Math.abs((e.changedTouches?e.changedTouches[0].clientX:e.clientX)-startX)+Math.abs((e.changedTouches?e.changedTouches[0].clientY:e.clientY)-startY);if(moved<10){window.open("https://wa.me/27694673884?text=Hi%20Kumeshen!%20I%20want%20a%20website%20for%20R999","_blank");}}
+wa.addEventListener('mousedown',startDrag);document.addEventListener('mousemove',moveDrag);document.addEventListener('mouseup',endDrag);
+wa.addEventListener('touchstart',startDrag,{passive:true});document.addEventListener('touchmove',moveDrag,{passive:true});document.addEventListener('touchend',endDrag);
+</script>
+</body>
+</html>
